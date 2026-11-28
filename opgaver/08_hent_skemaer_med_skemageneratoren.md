@@ -81,6 +81,10 @@ https://cloud.timeedit.net/ucvia/web/4/s.html?sid=<side>&object=<ext-id>&type=<t
   dem samlet: behold titellinjerne fra den første fil, én overskriftslinje (den,
   der starter med `Startdato`), og alle bookinger fra alle filer. En booking,
   der står i flere filer (fx med hold fra to grupper), skal kun med én gang.
+- Pas på: TE skriver et mellemrum efter hvert komma, også foran anførselstegn
+  (`08.02.2027, 09:00, "BA26SA-2, BA26SB-2", MKM`). Mellemrummet skal ignoreres,
+  ellers bliver cellen med flere hold delt, og kolonnerne forskubbes. Tjek at
+  hver række har dato og tid i de fire første kolonner.
 
 ## Eksempel
 
