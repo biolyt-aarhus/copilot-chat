@@ -16,9 +16,10 @@ kunne programmere.
 | 5 | Møderækker for en gruppe undervisere | [05_moederaekker.md](opgaver/05_moederaekker.md) |
 | 6 | Tjek en importfil, før du importerer den | [06_tjek_importfil.md](opgaver/06_tjek_importfil.md) |
 | 7 | Sammenlign TE med en plan og find det, der mangler | [07_sammenlign_med_te.md](opgaver/07_sammenlign_med_te.md) |
+| 8 | Links til skemaer for mange hold, undervisere eller lokaler på én gang (skemageneratoren) | [08_hent_skemaer_med_skemageneratoren.md](opgaver/08_hent_skemaer_med_skemageneratoren.md) |
 
 [grundregler.md](grundregler.md) er de fælles regler for importfiler og skal
-altid med. [skabeloner.md](skabeloner.md) fortæller, hvilke importskabeloner du
+altid med (undtagen til opgave 8, hvor der ikke laves en importfil). [skabeloner.md](skabeloner.md) fortæller, hvilke importskabeloner du
 skal have i DataManager.
 
 ## Det skal du have klar
