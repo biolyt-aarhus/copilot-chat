@@ -37,6 +37,11 @@ mødekalender F2027, reservationer fra DRS).
   af rækker, lange TE-udtræk) og lange importfiler.
 - Om Copilot kan levere en CSV-fil til download, eller om skemalæggerne altid
   skal kopiere fra en kodeblok.
+- Opgave 8 (skemageneratoren): URL-formatet er fra TE's egen hjælp på admin-siden
+  Skemageneratoren (højst 15 objekter pr. URL, `ucvia/web/4` gælder alle
+  skemalæggere). Ikke afprøvet: hvilken `sid` der er bedst, og om skemasiden har
+  en knap til at hente CSV. DRSViewer har et script, der henter og fletter
+  udtrækkene automatisk (`local_scripts/hent_te_udtraek.py`).
 - Opgave 4, 6 og 7 er ikke afprøvet med rigtige data. Opgave 1, 2, 3 og 5
   bygger på formater, der er importeret i TE.
 
